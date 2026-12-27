@@ -1,8 +1,8 @@
 from src.services.document_service import ingest_document
 
 result = ingest_document(
-    pdf_path="documents/Twintowers_PT_Receipt.pdf",
-    filename="Twintowers_PT_Receipt.pdf",
+    pdf_path="documents/sample.pdf",
+    filename="sample.pdf",
     document_id="sample_document_001",
 )
 
