@@ -1,6 +1,6 @@
 from src.ingestion.pdf_processor import process_pdf
 
-result = process_pdf("documents/Twintowers_PT_Receipt.pdf")
+result = process_pdf("documents/sample.pdf")
 
 print(f"Total chunks: {len(result)}")
 
